@@ -1,7 +1,8 @@
 # Piezo Harvest ⚡
 ### Interactive 3D Dual-Source Energy Harvesting Simulator
 
-[🎥 Watch Demo](demo/piezo-harvest-demo.mp4)
+## 🎥 Demo
+https://drive.google.com/file/d/1jix83IBtjlLXdPaK1ZART3IvaAAgLfQ4/view?usp=sharing
 
 
 Piezo Harvest is a browser-based research simulator that visualizes how a smartphone case can harvest ambient energy from both **motion** and **heat**.
@@ -119,8 +120,8 @@ npm run preview
 ### Live Lab
 
 <p float="left">
-  <img src="screenshots/one.png" width="250" />
-  <img src="screenshots/two.png" width="250" />
+  <img src="one.png" width="250" />
+  <img src="two.png" width="250" />
 </p>
 
 ---
